@@ -27,3 +27,5 @@ spring:
     port: 6380
     password: ${DB_PASSWORD}
 
+  profiles:
+    include: API-KEY

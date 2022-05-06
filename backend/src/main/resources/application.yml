@@ -28,4 +28,4 @@ spring:
     password: ${DB_PASSWORD}
 
   profiles:
-    include: API-KEY
+    include: API-KEY, credentials

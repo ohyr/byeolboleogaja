@@ -1,18 +1,18 @@
-<img src="README.assets/logo.png" alt="logo" style="zoom: 50%;" />
+<div align="center">
 
-<center>
+<img src="README.assets/logo.png" alt="logo" width="320" />
 
-## <center>별 보러 가자</center>
+## 별 보러 가자
 
-<center>메타버스 천문 체험 플랫폼</center>
+메타버스 천문 체험 플랫폼
 <br>
-<center><a href="https://www.notion.so/haeinpark/SSAFY-be109d4349604666b99b90c74158cd8e">팀 노션</a>　|　<a href="https://www.figma.com/file/gT8h8FPEXTNB7b1F1sRqHK/%EB%B3%84%EB%B3%B4%EB%9F%AC%EA%B0%80%EC%9E%90?node-id=0%3A1"> FIGMA </a>　|　<a href="https://docs.google.com/spreadsheets/d/1pjDT7OodQxBNo8Usj1N_JDam9GTGSz1guHb6KDOD1Sw/edit#gid=0"> 백 로그</a></center>
+<a href="https://www.notion.so/haeinpark/SSAFY-be109d4349604666b99b90c74158cd8e">팀 노션</a>　|　<a href="https://www.figma.com/file/gT8h8FPEXTNB7b1F1sRqHK/%EB%B3%84%EB%B3%B4%EB%9F%AC%EA%B0%80%EC%9E%90?node-id=0%3A1"> FIGMA </a>　|　<a href="https://docs.google.com/spreadsheets/d/1pjDT7OodQxBNo8Usj1N_JDam9GTGSz1guHb6KDOD1Sw/edit#gid=0"> 백 로그</a>
 
 
 
-## <center>기술 스택</center>
+## 기술 스택
 
-<center><b>Backend</b></center>
+<b>Backend</b>
 <br>
 <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=for-the-badge&logo=Spring Boot&logoColor=white">    
 <img src="https://img.shields.io/badge/Apach Kafka-231F20?style=for-the-badge&logo=Apache Kafka&logoColor=white">
@@ -21,7 +21,7 @@
 
 
 <br>
-<center><b>Frontend</b></center>
+<b>Frontend</b>
 <br>
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white"> 
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"> 
@@ -30,12 +30,14 @@
 
 
 <br>
-<center><b>Tools</b></center>
+<b>Tools</b>
 <br>
 <img src="https://img.shields.io/badge/Notion-001234?style=for-the-badge&logo=Notion&logoColor=white">
 <img src="https://img.shields.io/badge/MatterMost-0058CC?style=for-the-badge&logo=MatterMost&logoColor=white">
 <img src="https://img.shields.io/badge/Gitlab-FC6D26?style=for-the-badge&logo=Gitlab&logoColor=white">
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white">
+
+</div>
 
 
 
@@ -126,7 +128,7 @@ https://clipchamp.com/watch/NiLrmS6fPMp
 
 Git-flow로 개발을 진행했습니다. 자세한 Git 규칙은 [링크](https://www.notion.so/haeinpark/Git-917bbbb659c4428f92dda63abc1523fb)에서 보실 수 있습니다.
 
-<img src="README.assets/image-20220520111905688.png" alt="image-20220520111905688" style="zoom:50%;" />
+<img src="README.assets/image-20220520111905688.png" alt="image-20220520111905688" width="200" />
 
 ### 2. Jira
 
@@ -168,4 +170,18 @@ Git-flow로 개발을 진행했습니다. 자세한 Git 규칙은 [링크](https
 
 
 
-</center>
+---
+
+### 이 저장소의 정리 기록
+
+이 저장소는 2026년 12월에 공개 보관용으로 정리한 판입니다. 다른 곳에서 가져온 파일과 외부 글을 옮겨 담은 데이터를 모든 커밋에서 뺐습니다.
+
+- 3D 모델(`.glb`)
+- 그림(`.png`, `.jpg`, `.gif`). 팀 로고와 이 README의 그림은 남겼습니다.
+- 배경음악과 효과음(`.mp3`, `.wav`)
+- 글꼴로 만든 글자 그림(`frontend/src/assets/text/`)
+- DB와 Redis 덤프(`exec/dbdump/`)
+
+코드, 커밋 497개, 브랜치 4개(`main`, `master`, `develop`, `release`)는 그대로입니다. 커밋의 작성자, 날짜, 메시지도 그대로이고 커밋 해시만 바뀌었습니다. 빠진 파일이 있어서 이 저장소만으로는 실행되지 않습니다.
+
+2026년에 새로 만든 별보러가자는 https://byeol-boreo-gaja.ohyr.workers.dev 에서 볼 수 있습니다.
